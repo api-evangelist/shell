@@ -75,7 +75,6 @@ Everything profiled for Shell is published on APIs.io rather than in this reposi
 ### APIs (12)
 
 - [Shell Aviation Fuel Reseller API](https://apis.io/apis/shell/aviation-fuel-reseller/) — The Shell Aviation Fuel Reseller API enables aviation fuel resellers and operators to manage fuel procurement, pricing queries, order placement, and…
-- [Shell Accounts API](https://apis.io/apis/shell/shell-accounts-api/) — Manage loyalty accounts
 - [Shell Cards API](https://apis.io/apis/shell/shell-cards-api/) — Manage B2B fuel cards
 - [Shell Catalogue API](https://apis.io/apis/shell/shell-catalogue-api/) — Browse loyalty rewards catalogue
 - [Shell Invoices API](https://apis.io/apis/shell/shell-invoices-api/) — Manage fuel card invoices
@@ -85,6 +84,7 @@ Everything profiled for Shell is published on APIs.io rather than in this reposi
 - [Shell Points API](https://apis.io/apis/shell/shell-points-api/) — Query and manage loyalty points
 - [Shell Products API](https://apis.io/apis/shell/shell-products-api/) — Browse lubricants product catalogue
 - [Shell Sites API](https://apis.io/apis/shell/shell-sites-api/) — Query Shell fuel and EV charging sites
+- [Shell Accounts API](https://apis.io/apis/shell/shell-accounts-api/) — Manage loyalty accounts
 - [Shell Transactions API](https://apis.io/apis/shell/shell-transactions-api/) — Retrieve fuel card transaction data
 
 ### Published properties
@@ -226,7 +226,9 @@ What the API costs to run, by operation.
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://www.shell.com)
+- [Documentation](https://developer.shell.com/)
 - [Getting started](https://developer.shell.com/docs/welcome-shell-developer-portal)
+- [Sign up](https://account.shell.com/register?response_type=code&client_id=we4xtd5v4tm3axxgpte4d38wcqfzqam9&redirect_uri=https%3A//developer.shell.com/hybridauth-connect/authenticate/hybridauth_connect_external_sso&scope=openid&state=HA-ZLSU06YPN4VO2RWG1J5D8FTHMBKQ9ECAI3X7)
 - [Support](https://developer.shell.com/support)
 - [Blog](https://developer.shell.com/latest-updates)
 - [Terms of service](https://www.shell.com/terms-and-conditions)
@@ -236,18 +238,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 49.4** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 50.1** — developing · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 62.5 |
-| Contract quality | 62.8 |
+| Contract quality | 70.3 |
 | Contract governance | 27.3 |
-| Operational transparency | 26.3 |
+| Operational transparency | 23.8 |
 | Developer ergonomics | 51.2 |
-| Access clarity | 26.3 |
+| Access clarity | 25.5 |
 
-**Agent readiness 25.0** — agent-aware
+**Agent readiness 24.5** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -272,8 +274,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | partial |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 34.4** — Energy & Utilities
+**Regulatory alignment 29.5** — Energy & Utilities
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/shell/](https://apis.io/providers/shell/).
 
