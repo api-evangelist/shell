@@ -97,10 +97,12 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Shell Agentic Access](https://apis.io/agentic-access/shell/shell-agentic-access/)
 
-#### JSON Schema (31)
+#### JSON Schema (36)
 
 The data models the API reads and writes.
 
+- [AccountEnrollRequest](https://apis.io/schemas/shell/shell-account-enroll-request/)
+- [AccountUpdateRequest](https://apis.io/schemas/shell/shell-account-update-request/)
 - [AccountEnrollRequest](https://apis.io/schemas/shell/shell-accountenrollrequest/)
 - [AccountUpdateRequest](https://apis.io/schemas/shell/shell-accountupdaterequest/)
 - [Card](https://apis.io/schemas/shell/shell-card/)
@@ -114,19 +116,17 @@ The data models the API reads and writes.
 - [Shell Fuel Card](https://apis.io/schemas/shell/shell-fuel-card/)
 - [Invoice](https://apis.io/schemas/shell/shell-invoice/)
 - [InvoiceListResponse](https://apis.io/schemas/shell/shell-invoicelistresponse/)
+- [LoyaltyAccount](https://apis.io/schemas/shell/shell-loyalty-account/)
 - [LoyaltyAccount](https://apis.io/schemas/shell/shell-loyaltyaccount/)
 - [LoyaltyTransaction](https://apis.io/schemas/shell/shell-loyaltytransaction/)
+- [LubricantsAccount](https://apis.io/schemas/shell/shell-lubricants-account/)
 - [LubricantsAccount](https://apis.io/schemas/shell/shell-lubricantsaccount/)
 - [Offer](https://apis.io/schemas/shell/shell-offer/)
 - [OfferListResponse](https://apis.io/schemas/shell/shell-offerlistresponse/)
 - [Order](https://apis.io/schemas/shell/shell-order/)
 - [OrderCreateRequest](https://apis.io/schemas/shell/shell-ordercreaterequest/)
 - [OrderItem](https://apis.io/schemas/shell/shell-orderitem/)
-- [OrderListResponse](https://apis.io/schemas/shell/shell-orderlistresponse/)
-- [PointsBalance](https://apis.io/schemas/shell/shell-pointsbalance/)
-- [Product](https://apis.io/schemas/shell/shell-product/)
-- [ProductListResponse](https://apis.io/schemas/shell/shell-productlistresponse/)
-- …and 6 more published on APIs.io
+- …and 11 more published on APIs.io
 
 #### JSON Structure (2)
 
